@@ -7,3 +7,5 @@
 ## 🧭 核心業務流程 (Core Business Workflow)
 
 系統核心邏輯圍繞在「條件檢查」、「分流處理」與「候補三結局」三大階段：
+
+![Description](flowchart.png)
